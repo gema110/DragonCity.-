@@ -13,12 +13,6 @@ jobs:
       - name: Download project
         uses: actions/checkout@v4
 
-      - name: Extract Android project
-        run: |
-          unzip -o DragonCity_Android_Projekt.zip -d .
-          rm -f DragonCity_Android_Projekt.zip
-          rm -f .github/workflows/build-apk.yml
-
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
